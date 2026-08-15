@@ -20,7 +20,7 @@ provider "aws" {
 }
 
 resource "aws_instance" "demo1" {
-  ami           = "ami-02b64aa047cb5edf5"
+  ami           = "ami-001aa9e6d12a93b45"
   instance_type = "t2.micro"
 
   tags = {
